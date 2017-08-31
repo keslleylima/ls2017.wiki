@@ -27,6 +27,7 @@ proativamente servidores, nas instalações ou na nuvem.
 O GitLab é um software livre, que é distribuído pela licença MIT e funciona como um gerenciador de repositório
 de software. GitLab é similar ao GitHub, mas o GitLab permite que os desenvolvedores armazenem o código em seus
 próprios servidores, ao invés de em servidores operados pelo GitHub.  
+
 4. Jenkins
 Jenkins é um servidor de automação de código aberto, a Jenkins fornece centenas de plugins para apoiar a construção,
 implantação e automação de qualquer projeto. Jenkins gerencia e controla os processos do ciclo de vida do desenvolvimento
@@ -96,7 +97,7 @@ C* I / CD Security
 * PaaS / Container Service
 * Serverless / Event-based 
 
-#### Observability & Analysis - 50
+#### Observability & Analysis 
 * Monitoring 
 * Logging 
 * Tracing 
@@ -104,6 +105,11 @@ C* I / CD Security
 #### (f) para cada uma das subdivisões identificadas acima, ou tópico “maior” quando este não possuir subdivisão, identifique um produto/serviço que seria o que você selecionaria para um dado projeto que você tem em mente (crie em sua mente um projeto de desenvolvimento de software caso não já possua um);
 <pre>
 Mysql, Flink, GitHub, sonatype, Bitnami, Docker, Prometheus, Elastic, JAEGER, Firebase, Notary, Jenkis, Ansible, Infrakit e VmWare.
+O uso dessas ferramentas ou de outras é de fundamental auxílio em atividades do projeto, visto que muitas dessas 
+ferramentas automatizam determinadas atividades, auxilia em outras atividades, o que no fim gera uma maior eficiência e 
+consequentemente o uso dessas ferramentas em projetos faz com que seja entregue um produto de qualidade no tempo previsto, 
+o que é o idealizado no mercado atual.Portanto, o uso dessas ferramentas ou até mesmo outras se torna "obrigatório" em 
+grandes projetos ou até mesmo em menores para se destacar no mercado e gerar um produto de qualidade.
 
 </pre>
 
