@@ -10,7 +10,7 @@ Existem 297 produtos
 </pre>
 
 #### (c) selecione 10 produtos/serviços que você NÃO conhece e ambiente-se com o que eles oferecem, escreva um resumo de um parágrafo para cada um dos 10 desconhecidos;
-<pre>
+
 1. Microsft Azure
 O Microsoft Azure é uma plataforma cirado com objetivo de ser voltada à execução de aplicativos e serviços,
 baseada nos conceitos da computação em nuvem,esse serviçõ foi apresentado em 27 de outubro de 2008 durante
@@ -63,7 +63,7 @@ dentro de um container, e a partir desse momento o ambiente inteiro torna-se por
 O Flink é open source distribuída de data que suporta usos e casos de batch, streaming, relational queries, machine 
 learning e processamento de gráficos.Esse software é considerado como moderno na computação distribuída engines e
 uma alternativa para Hadoop MapReduce e Apache Storm e Spark.
-</pre>
+
 
 #### (d,e) crie na wiki de resposta uma entrada para cada tópico “maior”, ou seja, um para App Definition & Development, um para Orchestration & Management e assim por diante. Para cada um dos tópicos “maiores” (identificados no item acima), acrescente as subdivisões, quando houver, por exemplo, para o tópico “maior” Runtime, acrescente a subdivisão “Cloud-Native Storage”, “Container Runtime” e “Cloud-Native Network”;
  
