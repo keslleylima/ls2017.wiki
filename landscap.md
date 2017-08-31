@@ -1,3 +1,4 @@
+## Aula 5 - 30/08/2017
 #### (a) quantos produtos/serviços existem na figura?
 <pre>
 Existem 297 produtos
@@ -43,21 +44,68 @@ JAEGER é um sistema de rastreamento distribuído lançado como fonte aberta pel
 monitorar arquiteturas baseadas em micros erviços, que permite: propagação do contexto distribuído, monitoramento de
 transações distribuídas, análise de causa raiz, análise de dependência do serviço e otimização de desempenho / latência.  
 
-7. Elastic
-8. Prometheus
-9. Docker
-10. Flink
+7. Elastic  
+Elastic é É o fornecedor líder mundial de software que possibilita fazer dados estruturados e não estruturados,
+utilizáveis ​​em tempo real para casos de uso de pesquisa, log, segurança e análise. Seus principais produtos são:
+Kibana, Elasticsearch, Beats e Logstash.  
 
+8. Prometheus
+Promotheus é um sistema de monitoração de código aberto com um modelo de dados dimensionais, linguagem de consulta
+flexível, banco de dados de séries temporais eficientes e abordagem de alerta moderna. O prometheus possibilita
+consultas poderosas, ótima visualização dos dados e outras funcionalidades.
+
+9. Docker
+Docker é uma plataforma Open Source escrito em Go, que possibilita o empacotamento de uma aplicação ou ambiente inteiro 
+dentro de um container, e a partir desse momento o ambiente inteiro torna-se portável para qualquer outro Host que contenha o Docker instalado.  
+
+10. Flink
+O Flink é open source distribuída de data que suporta usos e casos de batch, streaming, relational queries, machine 
+learning e processamento de gráficos.Esse software é considerado como moderno na computação distribuída engines e
+uma alternativa para Hadoop MapReduce e Apache Storm e Spark.
 </pre>
 
-#### (d) crie na wiki de resposta uma entrada para cada tópico “maior”, ou seja, um para App Definition & Development, um para Orchestration & Management e assim por diante; 
-<pre> </pre>
+#### (d,e) crie na wiki de resposta uma entrada para cada tópico “maior”, ou seja, um para App Definition & Development, um para Orchestration & Management e assim por diante. Para cada um dos tópicos “maiores” (identificados no item acima), acrescente as subdivisões, quando houver, por exemplo, para o tópico “maior” Runtime, acrescente a subdivisão “Cloud-Native Storage”, “Container Runtime” e “Cloud-Native Network”;
+ 
+#### App Definition & Development 
+* Database & Data Warehouse 
+* Streaming 
+* SCM 
+* Registry Services 
+* Application Definition 
 
-#### (e) para cada um dos tópicos “maiores” (identificados no item acima), acrescente as subdivisões, quando houver, por exemplo, para o tópico “maior” Runtime, acrescente a subdivisão “Cloud-Native Storage”, “Container Runtime” e “Cloud-Native Network”;
-<pre> </pre>
+#### Orchestration & Management
+* Scheduling & Orchestration
+* Coordination & Service Discovery 
+* Service Management 
+
+#### Runtime
+* Cloud-Native Storage 
+* Container Runtime
+* Cloud-Native Network
+
+#### Provisioning
+* Bare Metal
+* Infr. Automation 
+* Host Management / Tooling 
+* CI / CD 
+C* I / CD Security
+
+#### Public Cloud 
+
+#### Platforms
+* PaaS / Container Service
+* Serverless / Event-based 
+
+#### Observability & Analysis - 50
+* Monitoring 
+* Logging 
+* Tracing 
 
 #### (f) para cada uma das subdivisões identificadas acima, ou tópico “maior” quando este não possuir subdivisão, identifique um produto/serviço que seria o que você selecionaria para um dado projeto que você tem em mente (crie em sua mente um projeto de desenvolvimento de software caso não já possua um);
-<pre> </pre>
+<pre>
+Mysql, Flink, GitHub, sonatype, Bitnami, Docker, Prometheus, Elastic, JAEGER, Firebase, Notary, Jenkis, Ansible, Infrakit e VmWare.
+
+</pre>
 
 
 
