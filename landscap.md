@@ -103,6 +103,45 @@ C* I / CD Security
 * Tracing 
 
 #### (f) para cada uma das subdivisões identificadas acima, ou tópico “maior” quando este não possuir subdivisão, identifique um produto/serviço que seria o que você selecionaria para um dado projeto que você tem em mente (crie em sua mente um projeto de desenvolvimento de software caso não já possua um);
+
+#### App Definition & Development 
+* Database & Data Warehouse - PostgreSQl
+* Streaming - Flink
+* SCM - GitHub
+* Registry Services - ATOMIC 
+* Application Definition - BitNami
+
+#### Orchestration & Management
+* Scheduling & Orchestration - Nomad
+* Coordination & Service Discovery - Eureka
+* Service Management - Vamp
+
+#### Runtime
+* Cloud-Native Storage - NetApp
+* Container Runtime - lxd
+* Cloud-Native Network - Romana
+
+#### Provisioning
+* Bare Metal - Foreman
+* Infr. Automation -Juju
+* Host Management / Tooling - CHEFF
+* CI / CD - Jenkins
+* I / CD Security -Aqua
+
+#### Public Cloud - Huawei
+
+#### Platforms
+* PaaS / Container Service - Apcera
+* Serverless / Event-based - Firebase
+
+#### Observability & Analysis 
+* Monitoring - Prometheus
+* Logging - Fluentd
+* Tracing - Jaeger
+
+
+## Atividades supervisionada 30/08 
+#### A figura (landscape), tema da aula, apresenta conjunto significativo de produtos e serviços. Escreva um texto explicando porque você teria interesse, ou não, em conhecer boa parte dos produtos e serviços contidos na figura.  
 <pre>
 Mysql, Flink, GitHub, sonatype, Bitnami, Docker, Prometheus, Elastic, JAEGER, Firebase, Notary, Jenkis, Ansible, Infrakit e VmWare.
 O uso dessas ferramentas ou de outras é de fundamental auxílio em atividades do projeto, visto que muitas dessas 
