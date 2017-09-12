@@ -1,6 +1,6 @@
 ## Aula 6: 06/09/2017
 #### (a) quantas tecnologias são referenciadas nos dois documentos
-61 tecnologias  
+88 tecnologias  
 #### (b) ambiente-se com as tecnologias citadas (o que fazem? qual a finalidade? quando é sugerido o uso delas? escreva um parágrafo para responder essas questões para pelo menos 20 tecnologias); 
 * Maven  é uma ferramenta de gerenciamento de projetos de software e compreensão baseado no modelo de objeto de projeto (POM), tem como finalidade a automação de compilação(build), primeiramente e principalmente usada em projetos java.O uso é sugerido quando se deseja agilizar o processo de buid e até mesmo controlar, além disso o uso do Maven é de grande utilidade para gerenciar as dependência.
 * Git é um sistema de controle de versão distribuído e de gerenciamento de código fonte. O git tem como finalidade resolver problemas de gerenciamento de mudança de arquivos e seu uso é sugerido para que deseja rapidez, visto que não há complicações ou dificuldades para fazer uma ação no repositorio principal, permite fazer uso(trabalhar) em qualquer lugar com internet, sugerido para equipes  onde se possa trabalhar no mesmo arquivo, além disso ter um controle de versão e um repositório comum , onde todos podem acessar.
@@ -14,5 +14,23 @@
 * Apache Mesos é um m kernel de sistemas distribuídos, que abstrai a CPU, memória, o armazenamento e outros recursos de computação longe das máquinas (físicas ou virtuais), sendo executado em todas as máquinas e fornece aplicativos (por exemplo, Hadoop, Elasticsearch) com APIs para gerenciamento de recursos e agendamento em ambientes inteiros de datacenter e nuvem.O Mesos tem como objetivo prover um core confiável e escalável para que diversas aplicações consigam compartilhar um mesmo cluster.O uso da ferramenta é indicado para todos que tem em mente o uso e aplicação da computação em nuvem, sendo essa ferramenta de grande ajuda.
 * É um sistema de gerenciamento de banco de dados que trabalha com objetos relacional, essa ferramenta e produzida e vendida pela empresa Oracle e tem como finalidade, como nome já diz, controlar as bases de dados e o banco de dados como um todo,sendo assim um dos principais sistema de gerenciamento de banco de dados(SGBD).É sugerido o uso para praticamente todas as aplicações que fazem uso do banco de dados relacional, desde simples a mais complexas.
 
-* Terraform é uma ferramenta open source que tem como finalidade apoiar na  criação e gerenciamento da stack de infraestrutura como código,  codificando as APIs em arquivos de configuração declarativos que podem ser compartilhados entre os membros da equipe, tratados como código, editados, revisados ​​e versionados.É recomendo o uso quando se deseja obter 
+* Terraform é uma ferramenta open source que tem como finalidade apoiar na  criação e gerenciamento da stack de infraestrutura como código,  codificando as APIs em arquivos de configuração declarativos que podem ser compartilhados entre os membros da equipe, tratados como código, editados, revisados ​​e versionados.É recomendo o uso quando se deseja obter
+
+*  VMware é um software/máquina virtual que permite a instalação e utilização de um sistema operacional dentro de outro dando suporte real a software de outros sistemas operativos.Usando software de virtualização como o VMware é possível executar um ou mais sistemas operacionais simultaneamente num ambiente isolado, sendo assim recomendável pra qualquer pessoa que deseja ter mais de um sistema operacional em uma mesma máquina física.
+
+* NetBeans IDE é um ambiente de desenvolvimento integrada e gratuita, que tem código aberto para desenvolvedores de software nas linguagens Java, C, C++, PHP, Groovy, Ruby, entre outras. O IDE é executado em muitas plataformas, como Windows, Linux, Solaris e MacOS. O uso dessa ferramenta é ideia para maioria dos programadores, visto que é uma ferramenta ampla que oferece suporte para diversas linguagens.
+
+* Spring MVC é um framework que tem como finalidade auxiliar no desenvolvimento de aplicações web e com essa ferramenta é possível construir aplicações web robustas e flexíveis, é recomendado para projetos onde faz uso do padrão MVC, visto que é uma ferramenta excelente para implementação dessa padrão.
+
+* Scala é uma linguagem de programação multiparadigma, que foi projetada como a finalidade de expressar padrões de programação comuns de uma forma concisa, elegante e type-safe. É recomendável para que deseja uma rápida implementação e melhoria no desempenho, suporte a XM.
+
+* MongoDB é uma aplicação(banco de dados) de código aberto, de alta performance, sem esquemas e orientado a documentos. Foi escrito na linguagem de programação C++, é orientado a documentos, é formado por um conjunto de documentos JSON.É recomendado para aplicações que são orientadas a documentos.
+
+* Vaadin é um framework de código aberto para desenvolvimento de aplicações Web (RIA). Diferentemente de bibliotecas JavaScript e plugins para navegadores, Vaadin atua como uma arquitetura do lado do servidor, isto é, a maioria de sua lógica é executada no servidor. A tecnologia AJAX é utilizada no lado do cliente para assegurar uma experiência rica e interativa. No lado do cliente, Vaadin foi feito sobre e pode ser estendido com o GWT (Google Web Toolkit).Um dos uso mais indicado da ferramenta é para usar Java (utilizando a Java EE) como a única linguagem de programação para criar conteúdo web. O framework incorpora programação orientada a eventos e widgets.
+
+* O Kubernetes é um sistema open-source para automatizar a implantação, dimensionamento e gerenciamento de aplicação em contêineres.É recomendável pois Possibilita o deploy de aplicações em containers Docker,possibilita uma escala de containers eficiente.
+
+* JavaServer Faces (JSF) é uma especificação Java para a construção de interfaces de usuário baseadas em componentes para aplicações web. Possui um modelo de programação dirigido a eventos, abstraindo os detalhes da manipulação dos eventos e organização dos componentes, permitindo que o programador se concentre na lógica da aplicação.
+
 #### (c) agora que já conhece provavelmente tecnologias antes “inexistentes”, escreva um parágrafo para responder a seguinte pergunta: Por que você usaria algumas das “novas” tecnologias?
+
