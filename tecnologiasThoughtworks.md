@@ -46,10 +46,4 @@ Bottled Water é uma feramenta que converte as mudanças no log escrito da Postg
 ##### 70. Clojure.spec
 É uma ferramenta que permite que a equipe de desenvolvimento relacione um tipo e também outros critérios para verificação da estrutura de dados, como por exemplo o intervalo de valores que são válidos.Após o estabelecimentos desse critérios o Clojure permite benefícios como validação, desestrutação da estrutura de dados e a geração de testes.Sendo assim, CLojure.spec é uma forma promissora de poder ter esse intervalo de valores.
 * link: https://clojure.org/about/spec
-##### 71. InSpec
 
-##### 72. Molecule
-##### 82. Avron
-##### 83. Elixir
-##### 93. ECMAScript 2017
-##### 94. Instana
