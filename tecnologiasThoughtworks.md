@@ -11,17 +11,31 @@ As arquiteturas sem servidor remete a aplicativos que dependem significativament
 ##### 16. Social code analysis
 A análise do código social faz uso de dados do sistema como dados de controle de versão, frequência de mudanças, tempo de mudança e a pessoa que fez determinada mudança.Com esses dados é feita uma análise sobre e essa análise é conhecida como análise do código social.
 ##### 24. HSTS
+HSTS é uma tecnologia capaz de notificar para o navegador que uma conexão entre ele e uma página só deve ser feita de forma segura, ajudando assim evitar ataques.
 ##### 25. Linux Security Modules
+É uma estrutura que possibilita o kernel do sistemas operacionais linux oferecer suporte a diversos modelos de segurança para o computador/dispositivo, ou seja, é uma ferramenta que fornece o que é necessitado para implementar com sucesso um módulo de controle de acesso obrigatório.
 ##### 26. Apache Mesos
+Apache Mesos é um projeto opne-source que tem como objetivo o gerenciamento de clusters de computadores, que são um conjunto de computadores interconectados que trabalham juntos e são vistos como um único sistema. 
 ##### 27. Auth0
+É uma plataforma de gestão de identidade "terceirizada" que acelera a entrega, reduz erros e tende a permitir uma resposta mais rápida às vulnerabilidades, além de ter acilidade de integração, variedade de protocolos e conectores suportados, e API de gerenciamento ricos.
 ##### 55. fastlane
+fastlane é a ferramenta para automatizar o processo de lançamento para aplicativos iOS e Android, lidando com todas as tarefas complicadas, repetitivas e massantes, tarefas como a geração de capturas de tela, o processamento de código e a liberação de sua aplicação.
+
 ##### 56. Grafana
+Grafana é uma ferramenta que permite pesquisar, visualizar alertar e ajudar na compreensão das métricas definidas, independentemente do local onde está armazenado. Além disso, permite a criação e compartilhamento de painéis  e a disseminação de uma cultura orientada a dados na equipe.
 ##### 66. Amazon Rekognitionnew
+O Amazon Rekognition é um serviço que facilita a adição de análise de imagens às aplicações, permitindo detectar objetos, rostos, reconhecer pessoas famosas e até identificar conteúdo inadequado em imagens. Além disso, como essa ferramenta é possível pesquisar e comparar as imagens, no caso comparar rostos.
 ##### 67. Android-x86
+É uma versão do sistema móvel que pode ser executada em notebooks e outros computadores compatíveis, tendo um projeto baseado no código-fonte do Android 4.0.3, e que funciona basicamente como um Android normal, com acesso ao Android Market, widgets e afins.
+
 ##### 68. Bottled Water
+Bottled Water é uma feramenta que converte as mudanças no log escrito da PostgreSQL em eventos Kafka, que é um sistema de código aberto com envio distribuído de mensagens que permite que você crie aplicativos em tempo real usando dados de streaming. Você pode enviar dados de streaming, como sequências de cliques de sites, transações financeiras e logs de aplicativo, para o cluster do Kafka.
 ##### 69. Claudianew
+É uma ferramenta que tem como objetivo facilitar a implantação de projetos em Node.js para a AWS Lambda e o Gateway da API. A ferramenta Claudianew facilita a implantação pois automatiza todas as tarefas relacionadas a implantação e configuração que são e estão sempre propensa a erros, isso permite que tenha a equipe focada em problemas importante de negócios ao invés de lidar com workflows ( fluxos de trabalho) de implantação da AWS.
 ##### 70. Clojure.spec
+É uma ferramenta que permite que a equipe de desenvolvimento relacione um tipo e também outros critérios para verificação da estrutura de dados, como por exemplo o intervalo de valores que são válidos.Após o estabelecimentos desse critérios o Clojure permite benefícios como validação, desestrutação da estrutura de dados e a geração de testes.Sendo assim, CLojure.spec é uma forma promissora de poder ter esse intervalo de valores.
 ##### 71. InSpec
+
 ##### 72. Molecule
 ##### 82. Avron
 ##### 83. Elixir
