@@ -1,6 +1,6 @@
 ## VisualVM
 
-O software analisado foi um app que convert dolar em real, que podes ser baixado em: https://app.box.com/s/rf0jh7kv77z8i8ozyy4j
+O software analisado foi um app que FAZ a conversão de uma valor em dólar para real, que podes ser baixado em: https://app.box.com/s/rf0jh7kv77z8i8ozyy4j
 
 O visualVm é uma ferramenta que integra algumas das ferramentas JDK de linha de comando e oferece recursos de perfil poderosos.As ferramentas de linha de comando que agrupa incluem jstat , JConsole , jstack, jmap e jinfo , que você obtém com sua distribuição JDK padrão. O VisualVM permitirá gerar e analisar dados de heap, rastrear vazamentos de memória, monitorar o coletor de lixo e executar a memória e o perfil de CPU, além de poder navegar e operar em MBeans. Enquanto o VisualVM é executado no JDK6, ele pode monitorar aplicativos criados desde JDK1.4.
 
